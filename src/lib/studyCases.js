@@ -32,9 +32,17 @@ export const STUDY_CASES = [
   },
   {
     slug: "sidequesting",
+    project: "sidequesting", // told as a story: src/studies/sidequesting.js (still being written)
     title: "Sidequesting",
     status: "In progress",
     year: 2026,
+    summary:
+      "A map of small, slightly unhinged things to do around New York, with the time, cost and level up front. I’m designing it and building it in code, to see how free time can turn into something you actually go do.",
+    image: {
+      type: "video",
+      src: "/media/study/sidequesting/thumbnail.mp4",
+      alt: "Sidequest app screens drifting by: a review, a profile with trait progress, the map of Manhattan with sidequest pins, the Staten Island Ferry detail and its tasks at the location",
+    },
   },
   {
     slug: "wehearyou",

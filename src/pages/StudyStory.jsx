@@ -208,8 +208,8 @@ function Block({ b }) {
       return (
         <figure className="story__merge">
           <ol>
-            {b.items.map((m) => (
-              <li key={m.from}>
+            {b.items.map((m, i) => (
+              <li key={`${m.from}-${i}`} /* one source can give more than one part */>
                 <span className="story__merge-from">{m.from}</span>
                 <span className="story__merge-took">{m.took}</span>
                 <span className="story__merge-to"><b>{m.to}</b>{m.screen}</span>
