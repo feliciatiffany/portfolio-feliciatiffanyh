@@ -1,7 +1,7 @@
 // Case study: Sidequesting. Rendered by src/pages/StudyStory.jsx. Still in progress.
 // Sources: the FigJam board (personas, journey maps, summary of opportunities, assumptions,
 // MVP priorities, four sketched directions), the Figma file Project3_prototype4 (Home options
-// A/B/C with notes, decision log, test plan, Prototype 4, colour systems, the gap list) and the
+// A/B/C with notes, decision log, test plan, Prototype 4, the gap list) and the
 // repo feliciatiffany/side-questing (the coded app, its catalog rules and GAPS.md).
 // Section shape and block kinds are the same as src/studies/meetup.js.
 const M = "/media/study/sidequesting";
@@ -167,9 +167,6 @@ export default {
             ["A list of what’s still open", "Every gap between the Figma frames and the app (for example, how XP is actually earned) is written down with a decision or marked open."],
           ],
         },
-        { kind: "h", text: "Sunset pop" },
-        { kind: "p", text: "Once the flow worked, I gave it colour. I tried a few palettes built on Material 3 (Retro sunset, Tropical punch, Sunset pop). M3 darkens the main colour so white text passes contrast, so my orange came out darker than I picked. In Sunset pop I kept the bright tones and put dark text on top instead, so it stays bright and still readable." },
-        { kind: "wide", src: `${M}/color-sunset-pop.webp`, alt: "Sunset pop palette: tangerine, aqua teal, mustard, pop pink and sky, with light and dark colour roles and a map home and profile shown in both modes", caption: "Sunset pop, in light and dark." },
       ],
     },
     {
